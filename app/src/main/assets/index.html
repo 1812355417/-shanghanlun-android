@@ -4,8 +4,8 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <meta name="theme-color" content="#f9f6f0">
-  <meta name="description" content="《伤寒论》方证辨识与图片抓药训练">
-  <title>伤寒论·方证辨识</title>
+  <meta name="description" content="伤寒抓药阁 · 方证辨识与图片抓药训练">
+  <title>伤寒抓药阁</title>
   <style>
     :root {
       --paper: #f9f6f0;
@@ -2290,10 +2290,10 @@
 
   <div class="page-shell">
     <header class="site-header">
-      <div class="brand" aria-label="伤寒论方证训练">
+      <div class="brand" aria-label="伤寒抓药阁方证训练">
         <span class="brand-seal" aria-hidden="true">方</span>
         <div class="brand-copy">
-          <span class="brand-title">伤寒论</span>
+          <span class="brand-title">伤寒抓药阁</span>
           <span class="brand-sub">方证训练</span>
         </div>
       </div>
@@ -2322,7 +2322,7 @@
           <p class="cover-eyebrow">经方临证 · 方证相应</p>
 
           <div class="cover-title-row">
-            <h1 class="cover-title" id="home-title">伤寒论·方证辨识</h1>
+            <h1 class="cover-title" id="home-title">伤寒抓药阁</h1>
             <span class="cover-seal" aria-hidden="true">方证</span>
           </div>
 
@@ -2488,7 +2488,7 @@
 
     <footer class="site-footer">
       <span>勤求古训 · 博采众方</span>
-      <span>《伤寒论》方证训练 · MVP</span>
+      <span>伤寒抓药阁 · 方证训练</span>
     </footer>
   </div>
 
@@ -2619,7 +2619,7 @@
         "当归": 1.0,
         "茵陈蒿": 1.0,
         "栀子": 1.0,
-        "黄柏": 1.0,
+        "黄柏": 1.5,
       };
 
       /**
@@ -3890,7 +3890,7 @@
         const questionCount = Math.min(QUESTIONS_PER_ROUND, CASES.length);
 
         if (questionCount === 0) {
-          console.error("[《伤寒论》方证训练] CASES 题库为空，无法开始训练。");
+          console.error("[伤寒抓药阁] CASES 题库为空，无法开始训练。");
           return;
         }
 
@@ -4124,7 +4124,7 @@
 
         if (herbNames.length > 9) {
           console.warn(
-            "[《伤寒论》方证训练] 当前题目药材总数为 " + herbNames.length + " 味，超过 9 味；固定散落布局可能变得拥挤。",
+            "[伤寒抓药阁] 当前题目药材总数为 " + herbNames.length + " 味，超过 9 味；固定散落布局可能变得拥挤。",
             herbNames
           );
         }
@@ -4509,7 +4509,7 @@
         showScreen("result", els.resultTitle);
 
         // 原型阶段记录到控制台，后续可替换为埋点或接口上报。
-        console.info("[《伤寒论》方证训练] 训练记录", state.lastRecord);
+        console.info("[伤寒抓药阁] 训练记录", state.lastRecord);
       }
 
       function renderResult(herbsAreCorrect, fullyCorrect) {

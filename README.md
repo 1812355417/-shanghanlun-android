@@ -1,4 +1,4 @@
-# 伤寒论·方证辨识 Android WebView
+# 伤寒抓药阁 Android WebView
 
 ## 产物
 
@@ -48,6 +48,8 @@ gradle assembleDebug
   - 状态栏、导航栏已隐藏；
   - H5 的“退出”按钮会弹出原生确认 Dialog；
   - 物理返回键在无网页历史时退出 App。
-- APK SHA-256：`753E4668EC13B581539C2FAEA3AB4492E6B1F97F2E5BBED8D7E6925A628091EA`
+- APK SHA-256：`724EBE3A62EB7711C0F0E169893517819241FE21E33A1710C0992CE5192BB119`
+- 应用名称已改为“伤寒抓药阁”，图标使用绘制的药童包装图。
+- `huangbai.png` 已替换为新的透明底图片，并在游戏中设置 `1.5` 缩放。
 
 > 工程已带 Gradle wrapper；若当前网络无法访问 Gradle 分发地址，可直接使用本机已安装的 Gradle 8.9 构建。
